@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>[Nome da corretora — a confirmar] · Corretora de seguros em Timbó/SC — exemplo demonstrativo</title>
+<meta name="description" content="Exemplo demonstrativo de página de corretora de seguros em Timbó/SC. Marca, ramos e telefone a confirmar.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1D2025">
+<style>
+:root{
+  --ink:#1D2025; --ink-2:#262B31; --paper:#F7F5F0; --paper-2:#EFECE3; --card:#fff;
+  --line:#E1DCD0; --text:#23262B; --muted:#4A4F57; --muted-dark:#C9CBD1;
+  --red:#C8102E; --wa:#0B6E39; --amber:#8A5A00; --amber-bg:#FBF3DC;
+  --radius:16px; --shadow:0 1px 2px rgba(29,32,37,.06),0 12px 32px -12px rgba(29,32,37,.18);
+  --font:"Inter Tight","Inter","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);color:var(--text);background:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:6px}
+
+/* selo de demonstração reforçado */
+.selo{background:var(--ink);color:#EDEAE2;text-align:center;font-size:.85rem;font-weight:600;padding:11px 16px;line-height:1.45}
+.selo b{color:#FF8095;font-weight:800;text-transform:uppercase;letter-spacing:.1em}
+.selo .sub{display:block;font-size:.78rem;color:var(--muted-dark);font-weight:500}
+
+.topo{position:sticky;top:0;z-index:20;background:rgba(247,245,240,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topo-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.marca{display:flex;align-items:center;gap:12px;min-height:44px}
+.mono{width:44px;height:44px;border-radius:11px;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.2rem;position:relative;flex:none}
+.mono::after{content:"";position:absolute;right:7px;bottom:7px;width:7px;height:7px;border-radius:50%;background:var(--red)}
+.marca .nome{font-weight:800;font-size:1rem;line-height:1.25;color:var(--ink)}
+.marca .nome small{display:block;font-weight:600;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:1px}
+.tag{display:inline-block;background:var(--amber-bg);color:var(--amber);border:1px dashed #D9B45B;font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:999px;vertical-align:middle}
+.topo-cta{font-weight:700;color:var(--muted);border:1.5px dashed #B9B3A4;border-radius:999px;padding:9px 16px;font-size:.9rem;white-space:nowrap}
+
+.hero{padding:48px 0 60px}
+.local{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.88rem;color:var(--red);margin-bottom:16px}
+h1{font-size:2.45rem;line-height:1.07;font-weight:800;letter-spacing:-.025em;color:var(--ink);max-width:16em;text-wrap:balance}
+h1 .risco{position:relative;white-space:nowrap}
+h1 .risco::after{content:"";position:absolute;left:0;right:0;bottom:.05em;height:.14em;background:var(--red);border-radius:2px;opacity:.9}
+.apoio{margin:20px 0 8px;font-size:1.13rem;color:var(--muted);max-width:36em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:1.02rem;border-radius:999px;padding:15px 28px;min-height:54px;text-decoration:none}
+.btn-placeholder{background:var(--wa);color:#fff;opacity:.92;cursor:not-allowed}
+.btn-linha{border:1.5px solid #B9B3A4;color:var(--ink)}
+.nota-demo{margin-top:16px;font-size:.88rem;color:var(--muted);max-width:38em}
+.hero-grid{display:grid;gap:36px}
+.cartao{background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:26px}
+.cartao h3{color:var(--ink);font-size:1.05rem;margin-bottom:14px}
+.cartao ul{list-style:none}
+.cartao li{padding:10px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;font-size:.96rem}
+.cartao li:last-child{border-bottom:none}
+.cartao .v{color:var(--muted);text-align:right}
+
+section{padding:56px 0}
+.sec-k{font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+h2{font-size:1.9rem;line-height:1.15;font-weight:800;letter-spacing:-.02em;color:var(--ink);max-width:22em;text-wrap:balance}
+.sec-apoio{margin-top:14px;color:var(--muted);font-size:1.05rem;max-width:40em}
+.grid{display:grid;gap:18px;margin-top:34px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 1px 2px rgba(29,32,37,.05)}
+.card .ico{width:46px;height:46px;border-radius:12px;background:var(--paper-2);display:grid;place-items:center;margin-bottom:14px}
+.card .ico svg{width:24px;height:24px;stroke:var(--ink)}
+.card h3{color:var(--ink);font-size:1.08rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.97rem}
+.card .tag{margin-top:14px}
+
+.faixa{background:var(--ink);color:#EDEAE2}
+.faixa h2{color:#fff}
+.faixa .sec-apoio{color:var(--muted-dark)}
+.passos{display:grid;gap:18px;margin-top:34px}
+.passo{background:var(--ink-2);border:1px solid #3A4048;border-radius:var(--radius);padding:24px}
+.passo .n{font-size:.8rem;font-weight:800;letter-spacing:.14em;color:#FF8095;text-transform:uppercase}
+.passo h3{color:#fff;margin:8px 0}
+.passo p{color:var(--muted-dark);font-size:.97rem}
+
+.prova{border:1.5px dashed #B9B3A4;background:var(--paper-2);border-radius:20px;padding:30px;margin-top:34px;text-align:center}
+.prova .estrelas{color:#C9C2B2;font-size:1.4rem;letter-spacing:4px}
+.prova h3{color:var(--ink);margin:10px 0 8px}
+.prova p{color:var(--muted);max-width:36em;margin:0 auto}
+
+.faq{margin-top:30px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{font-weight:700;color:var(--ink);cursor:pointer;font-size:1.02rem}
+.faq p{color:var(--muted);margin-top:10px;max-width:42em}
+
+.final{background:var(--ink);color:#EDEAE2;text-align:center;padding:64px 0}
+.final h2{color:#fff;margin:0 auto}
+.final p{color:var(--muted-dark);margin:16px auto 0;max-width:36em}
+.final .ctas{justify-content:center}
+footer{background:var(--ink);color:var(--muted-dark);border-top:1px solid #3A4048;padding:28px 0 96px;font-size:.9rem}
+footer .wrap{display:grid;gap:8px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;background:var(--wa);color:#fff;text-align:center;font-weight:800;border-radius:999px;padding:16px;box-shadow:var(--shadow);font-size:.98rem}
+@media(min-width:820px){
+  h1{font-size:3.3rem}
+  .hero-grid{grid-template-columns:1.25fr .85fr;align-items:center}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .passos{grid-template-columns:repeat(3,1fr)}
+  .fixo{display:none}
+  footer{padding-bottom:28px}
+}
+</style>
+</head>
+<body>
+
+<div class="selo"><b>Exemplo demonstrativo</b> — estrutura de página montada para apresentação. Marca, ramos, telefone e provas ainda não confirmados.
+<span class="sub">Nada aqui é a página oficial da corretora. Os campos entre colchetes entram só depois da confirmação com o responsável.</span></div>
+
+<header class="topo"><div class="wrap topo-in">
+  <div class="marca"><div class="mono">?</div>
+    <div class="nome">[Nome da corretora — a confirmar]<small>Corretora de seguros · Timbó/SC</small></div>
+  </div>
+  <span class="topo-cta">[WhatsApp — número a confirmar]</span>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap hero-grid">
+  <div>
+    <span class="local">● Centro de Timbó/SC — endereço do registro público, a confirmar</span>
+    <h1>Seguro cotado com corretor de Timbó, que você <span class="risco">conhece e encontra</span>.</h1>
+    <p class="apoio">Sem formulário frio de seguradora grande e sem robô: você conta o que quer proteger, recebe a cotação explicada em linguagem simples e sabe exatamente com quem falar quando precisar.</p>
+    <div class="ctas">
+      <span class="btn btn-placeholder" aria-disabled="true">[Botão de WhatsApp — número a confirmar]</span>
+      <a class="btn btn-linha" href="#como-funciona">Como funciona a cotação</a>
+    </div>
+    <p class="nota-demo">Nesta demonstração o botão não chama ninguém: o número real de atendimento entra aqui depois de confirmado. Na página final, é um toque do Google direto para a conversa.</p>
+  </div>
+  <aside class="cartao" aria-label="Dados a confirmar">
+    <h3>O que entra aqui, confirmado com você</h3>
+    <ul>
+      <li><span>Marca da corretora</span><span class="v">[a confirmar]</span></li>
+      <li><span>Responsável pelo atendimento</span><span class="v">[nome a confirmar]</span></li>
+      <li><span>WhatsApp de cotação</span><span class="v">[número a confirmar]</span></li>
+      <li><span>Endereço</span><span class="v">Av. Getúlio Vargas, 373-03, Centro*</span></li>
+      <li><span>Horário</span><span class="v">Seg–sex, 8h30–18h*</span></li>
+      <li><span>Foto do escritório/equipe</span><span class="v">[foto real a enviar]</span></li>
+    </ul>
+    <p style="margin-top:14px;font-size:.85rem;color:var(--muted)">* Dados do registro público atual no Google, a confirmar na visita. Hoje o perfil mostra só um nome genérico, sem telefone e com foto da loja vizinha — é isso que esta página corrige.</p>
+  </aside>
+</div></div>
+
+<section id="ramos"><div class="wrap">
+  <p class="sec-k">Ramos</p>
+  <h2>O que você pode proteger — lista final só com os ramos reais da corretora.</h2>
+  <p class="sec-apoio">Os cartões abaixo são a estrutura de exemplo. Cada ramo só permanece na página se a corretora realmente trabalhar com ele, confirmado na conversa de alinhamento.</p>
+  <div class="grid">
+    <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 16l1.5-6A2 2 0 0 1 7.4 8.5h9.2a2 2 0 0 1 1.9 1.5L20 16M4 16h16M4 16v3m16-3v3M7 19a1.6 1.6 0 1 0 0 .01M17 19a1.6 1.6 0 1 0 0 .01"/></svg></div>
+      <h3>Seguro auto</h3><p>Cotação para o seu carro com cobertura explicada item a item — o que entra, o que não entra e por quê — antes de você assinar.</p><span class="tag">Ramo a confirmar</span></article>
+    <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 20s-7-4.3-9-9a5 5 0 0 1 9-3 5 5 0 0 1 9 3c-2 4.7-9 9-9 9z"/></svg></div>
+      <h3>Seguro de vida</h3><p>Proteção para a família com valor e prazo dimensionados para a sua realidade, sem pacote empurrado.</p><span class="tag">Ramo a confirmar</span></article>
+    <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 11l8-7 8 7M6 9.5V20h12V9.5M10 20v-6h4v6"/></svg></div>
+      <h3>Seguro residencial</h3><p>Sua casa protegida contra os imprevistos que realmente acontecem, com assistência explicada sem letra miúda.</p><span class="tag">Ramo a confirmar</span></article>
+    <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 20V8l6-4v16M10 20V12h10v8M4 20h16M7 8h.01M7 12h.01M14 16h.01"/></svg></div>
+      <h3>Seguro empresarial</h3><p>Para o comércio e a empresa de Timbó e região: patrimônio, responsabilidade e continuidade do negócio.</p><span class="tag">Ramo a confirmar</span></article>
+    <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="5.5" cy="16.5" r="3"/><circle cx="18.5" cy="16.5" r="3"/><path d="M5.5 16.5L9 10h4l2.5 6.5M13 10l1.5-3H17"/></svg></div>
+      <h3>Seguro moto</h3><p>Quem roda todo dia não pode ficar a pé no primeiro imprevisto. Cotação direta, sem burocracia.</p><span class="tag">Ramo a confirmar</span></article>
+    <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <h3>Outro ramo?</h3><p>[Espaço para o ramo real que a corretora confirmar — consórcio, previdência, saúde ou outro. Nada entra sem confirmação.]</p><span class="tag">A definir com o responsável</span></article>
+  </div>
+</div></section>
+
+<section class="faixa" id="como-funciona"><div class="wrap">
+  <p class="sec-k">Como funciona</p>
+  <h2>Cotar leva uma conversa. Entender a cotação, outra — sem jargão.</h2>
+  <p class="sec-apoio">Estrutura de exemplo do atendimento. Os prazos e condições reais são os da corretora, confirmados antes da página ir ao ar.</p>
+  <div class="passos">
+    <article class="passo"><p class="n">Passo 1</p><h3>Você chama e conta o que quer proteger</h3><p>Carro, casa, família ou empresa. Nome, telefone e o que quer segurar — só isso para começar.</p></article>
+    <article class="passo"><p class="n">Passo 2</p><h3>Recebe a cotação explicada</h3><p>Cobertura, franquia e preço lado a lado, em linguagem simples. Você compara sabendo o que está comparando.</p></article>
+    <article class="passo"><p class="n">Passo 3</p><h3>Fecha com quem você encontra depois</h3><p>Corretor em Timbó, com endereço e rosto. Se um dia precisar acionar o seguro, sabe exatamente a quem procurar.</p></article>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <p class="sec-k">Prova</p>
+  <h2>Confiança se mostra — com prova real, não inventada.</h2>
+  <div class="prova">
+    <div class="estrelas" aria-hidden="true">☆☆☆☆☆</div>
+    <h3>[Avaliações reais de clientes entram aqui]</h3>
+    <p>Hoje o perfil no Google não tem nenhuma avaliação. Na página final, este espaço mostra a nota real e as avaliações de clientes atendidos, coletadas com a rotina de pedidos após cada atendimento — sem depoimento inventado e sem nota maquiada. Credenciais que o responsável autorizar divulgar também entram aqui: [registro/credencial a confirmar].</p>
+  </div>
+
+  <div class="faq">
+    <details><summary>Por que cotar com corretor local em vez de direto na seguradora?</summary>
+      <p>Porque na hora do sinistro você fala com uma pessoa que conhece o seu caso e está em Timbó — não com uma fila de atendimento. A cotação compara opções para o seu perfil em vez de empurrar um pacote único. <em>[Texto de exemplo, a ajustar com o posicionamento real da corretora.]</em></p></details>
+    <details><summary>Quanto custa cotar?</summary>
+      <p>[Condição real a confirmar com o responsável antes da publicação — nenhum valor é prometido nesta demonstração.]</p></details>
+    <details><summary>Quais seguradoras a corretora trabalha?</summary>
+      <p>[Lista real a confirmar. Nenhuma marca de seguradora é citada nesta demonstração para não afirmar parceria que não foi confirmada.]</p></details>
+    <details><summary>Onde fica a corretora?</summary>
+      <p>Av. Getúlio Vargas, 373-03, Centro, Timbó/SC — endereço do registro público atual, a confirmar. Na página final entra o botão de rota do Google Maps. Horário do registro: segunda a sexta, 8h30–18h, também a confirmar.</p></details>
+  </div>
+</div></section>
+
+<div class="final"><div class="wrap">
+  <h2>Quer cotar com quem você conhece e encontra?</h2>
+  <p>Na página final, este é o botão que transforma a visita do Google em pedido de cotação na sua mão — com nome, telefone e o que a pessoa quer segurar.</p>
+  <div class="ctas"><span class="btn btn-placeholder" aria-disabled="true">[Pedir cotação no WhatsApp — número a confirmar]</span></div>
+</div></div>
+</main>
+
+<footer><div class="wrap">
+  <p><strong style="color:#fff">[Nome da corretora — a confirmar]</strong> · Corretora de seguros em Timbó/SC</p>
+  <p>Av. Getúlio Vargas, 373-03, Centro, Timbó/SC · Seg–sex, 8h30–18h <em>(registro público, a confirmar)</em> · Telefone/WhatsApp: [a confirmar]</p>
+  <p>Página de demonstração preparada por Anderson Costa · dezembro de 2026. Não é a página oficial da corretora; marca, ramos, contatos e provas dependem de confirmação do responsável.</p>
+</div></footer>
+
+<div class="fixo">[Pedir cotação — WhatsApp a confirmar]</div>
+</body>
+</html>

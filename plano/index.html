@@ -1,0 +1,726 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Anderson Costa — Plano antes da parcela</title>
+<meta name="description" content="Diagnóstico gratuito de 15 min: planejamento patrimonial com consórcio, conta completa e sem promessa." />
+<meta name="theme-color" content="#0b0f14" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f14'/%3E%3Crect x='14' y='28' width='36' height='8' fill='%23c6ff00'/%3E%3C/svg%3E" />
+<script id="landing-config">
+window.LANDING_CONFIG = {
+nome: 'Anderson Costa',
+handle: '@andcostabr',
+waBaseUrl: 'https://wa.me/message/PF4MBFS2LIKIC1',
+ctaTexto: 'Quero meu diagnóstico — PLANO',
+mensagemPadrao: 'PLANO — quero o diagnóstico gratuito de 15 min.'
+};
+</script>
+<style>
+:root {
+--dark-0: #0b0f14;
+--dark-1: #0f151d;
+--dark-card: #131c26;
+--dark-line: #212e3d;
+--paper: #f6f4ef;
+--paper-card: #ffffff;
+--paper-line: #e2ddd2;
+--ink-dark: #10161f;
+--mut-dark: #4f5968;
+--ink-light: #f4f7fb;
+--mut-light: #adb8c7;
+--tijolo: #d84b38;
+--hoje-bg: #f8efed;
+--hoje-line: #e4cac4;
+--hoje-ink: #8f3b30;
+--lime: rgb(198, 255, 0);
+--lime-hover: #d8ff4d;
+--sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+--serif: Georgia, 'Times New Roman', serif;
+--max: 760px;
+--rad: 14px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; background: var(--dark-0); -webkit-font-smoothing: antialiased; }
+body { font-family: var(--sans); font-size: 17px; line-height: 1.6; color: var(--ink-dark); background: var(--paper); overflow-x: clip; }
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; color: inherit; }
+button { background: none; border: 0; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--tijolo); outline-offset: 3px; }
+.dark :focus-visible { outline-color: var(--lime); }
+.wrap { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: clamp(20px, 5vw, 36px); }
+.blk { padding-block: clamp(64px, 9vw, 96px); }
+.dark { background: var(--dark-0); color: var(--ink-light); }
+.dark-alt { background: var(--dark-1); color: var(--ink-light); border-top: 1px solid var(--dark-line); }
+.light { background: var(--paper); color: var(--ink-dark); border-top: 1px solid var(--paper-line); }
+.kick {
+font-size: 12px;
+font-weight: 700;
+letter-spacing: 0.2em;
+text-transform: uppercase;
+color: var(--mut-dark);
+margin-bottom: 16px;
+text-align: center;
+}
+.dark .kick, .dark-alt .kick { color: var(--mut-light); }
+h1, h2 {
+font-weight: 800;
+letter-spacing: -0.028em;
+line-height: 1.08;
+text-align: center;
+}
+h1 { font-size: clamp(36px, 9.4vw, 66px); color: var(--ink-light); max-width: 15ch; margin-inline: auto; }
+h2 { font-size: clamp(28px, 6.2vw, 44px); margin-bottom: 14px; }
+h1 em, h2 em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: 0; }
+.tijolo { color: var(--tijolo); }
+.sub {
+text-align: center;
+font-size: clamp(16px, 2.2vw, 18.5px);
+line-height: 1.6;
+max-width: 52ch;
+margin: 16px auto 0;
+color: var(--mut-dark);
+}
+.dark .sub, .dark-alt .sub { color: var(--mut-light); }
+.dark .sub strong, .dark-alt .sub strong { color: var(--ink-light); }
+/* CTA único — verde-limão (198,255,0) */
+.cta {
+display: flex;
+align-items: center;
+justify-content: center;
+width: 100%;
+max-width: 430px;
+min-height: 56px;
+margin: 28px auto 0;
+padding: 15px 22px;
+border-radius: var(--rad);
+background: var(--lime);
+color: var(--dark-0);
+font-size: 16.5px;
+font-weight: 800;
+letter-spacing: -0.01em;
+text-align: center;
+box-shadow: 0 12px 28px -12px rgba(198, 255, 0, 0.35);
+transition: transform 160ms ease, background-color 160ms ease;
+}
+.cta:hover { background: var(--lime-hover); transform: translateY(-2px); }
+.micro {
+text-align: center;
+font-size: 13.5px;
+color: var(--mut-light);
+margin-top: 12px;
+}
+.micro strong { color: var(--ink-light); }
+/* 1. HERO */
+.hero {
+padding-block: clamp(44px, 7vw, 76px) clamp(52px, 7.5vw, 76px);
+background: radial-gradient(95% 75% at 50% 0%, #15202e 0%, var(--dark-0) 68%);
+}
+.limit {
+display: none;
+max-width: 50ch;
+margin: 16px auto 0;
+padding: 10px 14px;
+border-radius: 10px;
+background: var(--dark-card);
+border: 1px solid var(--dark-line);
+font-size: 14px;
+text-align: center;
+color: var(--ink-light);
+}
+.limit.on { display: block; }
+.cenas {
+margin-top: clamp(34px, 5.5vw, 48px);
+padding-top: 24px;
+border-top: 1px solid var(--dark-line);
+text-align: center;
+}
+.cenas-t {
+font-size: 12.5px;
+font-weight: 600;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+color: var(--mut-light);
+margin-bottom: 14px;
+}
+.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.chip {
+min-height: 42px;
+padding: 8px 15px;
+border-radius: 999px;
+border: 1px solid #2d3c4f;
+background: var(--dark-card);
+color: var(--mut-light);
+font-size: 14.5px;
+font-weight: 600;
+transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+.chip:hover { color: var(--ink-light); border-color: var(--ink-light); }
+.chip[aria-pressed='true'] { background: var(--ink-light); color: var(--dark-0); border-color: var(--ink-light); }
+/* 2. EXTRATO DA DOR */
+.ledger {
+max-width: 580px;
+margin: 28px auto 0;
+background: var(--dark-card);
+border: 1px solid var(--dark-line);
+border-radius: var(--rad);
+padding: 6px clamp(18px, 4vw, 26px);
+}
+.ledger-row {
+display: flex;
+justify-content: space-between;
+align-items: baseline;
+gap: 16px;
+padding: 18px 0;
+border-bottom: 1px dashed #2b394b;
+font-size: 16.5px;
+}
+.ledger-row:last-child { border-bottom: 0; }
+.ledger-row span { color: var(--mut-light); }
+.ledger-row strong { color: var(--ink-light); text-align: right; }
+.punch {
+text-align: center;
+font-size: clamp(22px, 5vw, 32px);
+font-weight: 800;
+letter-spacing: -0.022em;
+line-height: 1.2;
+margin-top: 28px;
+color: var(--ink-light);
+}
+.punch em { font-family: var(--serif); font-style: italic; font-weight: 400; color: var(--mut-light); }
+/* 3. PONTO A -> PONTO B */
+.ab {
+display: grid;
+grid-template-columns: repeat(2, minmax(0, 1fr));
+gap: 16px;
+margin-top: 32px;
+}
+.ab-card { border-radius: var(--rad); padding: clamp(22px, 4vw, 28px); }
+.ab-hoje { background: var(--hoje-bg); border: 1px solid var(--hoje-line); color: var(--ink-dark); }
+.ab-plano { background: var(--dark-0); border: 1px solid var(--dark-line); color: var(--ink-light); }
+.ab-tag {
+font-size: 12px;
+font-weight: 800;
+letter-spacing: 0.2em;
+text-transform: uppercase;
+margin-bottom: 16px;
+}
+.ab-hoje .ab-tag { color: var(--hoje-ink); }
+.ab-plano .ab-tag { color: var(--lime); }
+.ab-list { list-style: none; display: grid; gap: 12px; font-size: 16px; line-height: 1.5; }
+.ab-list li { position: relative; padding-left: 18px; }
+.ab-hoje .ab-list li { color: #3a3433; }
+.ab-hoje .ab-list li::before { content: '—'; position: absolute; left: 0; color: var(--hoje-ink); }
+.ab-plano .ab-list li { color: var(--ink-light); }
+.ab-plano .ab-list li::before {
+content: '';
+position: absolute;
+left: 0;
+top: 9px;
+width: 7px;
+height: 7px;
+border-radius: 2px;
+background: var(--lime);
+}
+/* 4. A CONTA, SEM PROMESSA */
+.calc {
+max-width: 580px;
+margin: 28px auto 0;
+background: var(--paper-card);
+border: 1px solid var(--paper-line);
+border-radius: var(--rad);
+padding: clamp(22px, 4vw, 30px);
+}
+.calc-lbl {
+display: flex;
+justify-content: space-between;
+align-items: baseline;
+gap: 12px;
+font-size: 15.5px;
+font-weight: 700;
+color: var(--mut-dark);
+margin-bottom: 10px;
+}
+.calc-lbl output { color: var(--ink-dark); font-size: 20px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.calc input[type='range'] { width: 100%; height: 32px; accent-color: var(--ink-dark); cursor: pointer; }
+.calc-res {
+margin-top: 22px;
+padding-top: 20px;
+border-top: 1px solid var(--paper-line);
+text-align: center;
+}
+.calc-res small { display: block; font-size: 14px; color: var(--mut-dark); margin-bottom: 4px; }
+.calc-res strong {
+display: block;
+font-size: clamp(38px, 9.5vw, 54px);
+font-weight: 800;
+letter-spacing: -0.032em;
+line-height: 1.05;
+color: var(--ink-dark);
+font-variant-numeric: tabular-nums;
+}
+.calc-nota {
+margin-top: 12px;
+font-size: 13.5px;
+line-height: 1.5;
+color: var(--mut-dark);
+text-align: center;
+}
+.conta-lines {
+max-width: 580px;
+margin: 24px auto 0;
+list-style: none;
+border-top: 1px solid var(--paper-line);
+}
+.conta-lines li {
+padding: 15px 0;
+border-bottom: 1px solid var(--paper-line);
+font-size: 15.5px;
+color: var(--mut-dark);
+}
+.conta-lines strong { color: var(--ink-dark); }
+/* 5. DIAGNÓSTICO EM 3 PASSOS + NÃO SERVE */
+.passos {
+max-width: 580px;
+margin: 28px auto 0;
+border-top: 1px solid var(--paper-line);
+}
+.passo {
+display: grid;
+grid-template-columns: 38px minmax(0, 1fr);
+gap: 14px;
+padding: 18px 0;
+border-bottom: 1px solid var(--paper-line);
+align-items: start;
+}
+.passo b { font-size: 14px; font-weight: 800; color: var(--ink-dark); padding-top: 3px; }
+.passo h3 { font-size: 17.5px; font-weight: 800; color: var(--ink-dark); margin-bottom: 2px; }
+.passo p { font-size: 15.5px; color: var(--mut-dark); }
+.nao-box {
+max-width: 580px;
+margin: 28px auto 0;
+background: var(--paper-card);
+border: 1px solid var(--paper-line);
+border-radius: var(--rad);
+padding: clamp(20px, 4vw, 28px);
+}
+.nao-box h3 { font-size: 18px; font-weight: 800; color: var(--ink-dark); margin-bottom: 14px; }
+.nao-list { list-style: none; display: grid; gap: 10px; font-size: 15.5px; color: var(--mut-dark); }
+.nao-list li { position: relative; padding-left: 18px; }
+.nao-list li::before { content: '×'; position: absolute; left: 0; color: var(--hoje-ink); font-weight: 800; }
+.nao-foot {
+margin-top: 16px;
+padding-top: 14px;
+border-top: 1px solid var(--paper-line);
+font-size: 15.5px;
+font-weight: 700;
+color: var(--ink-dark);
+}
+/* 6. DECISÃO + ASSINATURA + FOOTER */
+.decisao {
+background: radial-gradient(95% 75% at 50% 100%, #141e2b 0%, var(--dark-0) 70%);
+padding-bottom: clamp(48px, 7vw, 68px);
+}
+.assinatura {
+max-width: 580px;
+margin: 40px auto 0;
+padding: 20px 22px;
+background: var(--dark-card);
+border: 1px solid var(--dark-line);
+border-radius: var(--rad);
+text-align: left;
+}
+.assinatura blockquote {
+font-family: var(--serif);
+font-style: italic;
+font-size: clamp(17.5px, 2.8vw, 21px);
+line-height: 1.5;
+color: var(--ink-light);
+}
+.assinatura p {
+margin-top: 10px;
+font-size: 12.5px;
+font-weight: 700;
+letter-spacing: 0.14em;
+text-transform: uppercase;
+color: var(--mut-light);
+}
+footer {
+background: var(--dark-0);
+border-top: 1px solid var(--dark-line);
+color: var(--mut-light);
+text-align: center;
+font-size: 13px;
+line-height: 1.6;
+padding: 26px 20px 92px;
+}
+footer strong { color: var(--ink-light); }
+footer .legal { max-width: 60ch; margin: 6px auto 0; }
+/* Sticky CTA — só depois de rolar a hero */
+.sticky {
+position: fixed;
+left: 16px;
+right: 16px;
+bottom: 16px;
+z-index: 20;
+display: flex;
+justify-content: center;
+pointer-events: none;
+transform: translateY(150%);
+transition: transform 220ms ease;
+}
+.sticky.on { transform: translateY(0); }
+.sticky .cta {
+margin: 0;
+pointer-events: auto;
+box-shadow: 0 18px 36px -10px rgba(0, 0, 0, 0.72), 0 8px 22px -10px rgba(198, 255, 0, 0.34);
+}
+@media (max-width: 640px) {
+.ab { grid-template-columns: 1fr; }
+.cta { font-size: 15.5px; padding: 15px 16px; }
+.ledger-row { font-size: 15.5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+html { scroll-behavior: auto; }
+.cta, .sticky, .chip { transition: none; }
+}
+</style>
+</head>
+<body>
+<!-- QUEBRA 1: HERO ESCURA FRIA -->
+<header class="dark hero" id="hero">
+<div class="wrap">
+<p class="kick">Anderson Costa · Planejamento patrimonial</p>
+<h1 id="h-title">Anos de trabalho.<br><span class="tijolo">Nada</span> com <em>seu nome.</em></h1>
+<p class="sub" id="h-sub">
+Planejamento patrimonial com <strong>consórcio</strong> — conta completa, sem promessa.
+</p>
+<p class="limit" id="h-limit" role="note"></p>
+<a
+class="cta js-wa"
+id="cta-hero"
+href="https://wa.me/message/PF4MBFS2LIKIC1?text=PLANO%20%E2%80%94%20quero%20o%20diagn%C3%B3stico%20gratuito%20de%2015%20min."
+target="_blank"
+rel="noopener noreferrer"
+>Quero meu diagnóstico — PLANO</a>
+<p class="micro">Diagnóstico gratuito de 15 min · palavra <strong>PLANO</strong> no WhatsApp · sem compromisso</p>
+<div class="cenas">
+<p class="cenas-t">Qual é a sua cena?</p>
+<div class="chips" role="group" aria-label="Escolha o seu perfil">
+<button type="button" class="chip" data-a="empreendedor" aria-pressed="false">Empreendo</button>
+<button type="button" class="chip" data-a="liberal" aria-pressed="false">Profissional liberal</button>
+<button type="button" class="chip" data-a="assalariado" aria-pressed="false">Salário bom</button>
+<button type="button" class="chip" data-a="aposentadoria" aria-pressed="false">Aposentadoria</button>
+<button type="button" class="chip" data-a="indicacao" aria-pressed="false">Vim por indicação</button>
+</div>
+</div>
+</div>
+</header>
+<main>
+<!-- QUEBRA 2: EXTRATO DA DOR -->
+<section class="blk dark-alt" id="extrato">
+<div class="wrap">
+<p class="kick">Extrato da dor</p>
+<h2>Entra. Sai. <em>Não fica.</em></h2>
+<div class="ledger" id="ledger">
+<div class="ledger-row"><span>Anos de trabalho</span><strong>renda passou pela sua mão</strong></div>
+<div class="ledger-row"><span>Boletos, padrão e urgências</span><strong>levaram quase tudo</strong></div>
+<div class="ledger-row"><span>Patrimônio no seu nome</span><strong>quase nada</strong></div>
+</div>
+<p class="punch" id="punch">O problema não é ganhar. É <em>não sobrar destino.</em></p>
+</div>
+</section>
+<!-- QUEBRA 3: PONTO A -> PONTO B -->
+<section class="blk light" id="ponto-ab">
+<div class="wrap">
+<p class="kick">Ponto A → Ponto B</p>
+<h2>Daqui a 5 anos, <em>qual cena?</em></h2>
+<div class="ab">
+<article class="ab-card ab-hoje">
+<h3 class="ab-tag">Hoje · Ponto A</h3>
+<ul class="ab-list" id="l-hoje">
+<li>Dinheiro sem destino definido</li>
+<li>Sonho adiado “para quando sobrar”</li>
+<li>Nunca sobra</li>
+</ul>
+</article>
+<article class="ab-card ab-plano">
+<h3 class="ab-tag">Com plano · Ponto B</h3>
+<ul class="ab-list" id="l-plano">
+<li>Valor separado com destino e nome</li>
+<li>Conta completa antes de assinar</li>
+<li>Patrimônio em construção, mês a mês</li>
+</ul>
+</article>
+</div>
+</div>
+</section>
+<!-- QUEBRA 4: A CONTA, SEM PROMESSA -->
+<section class="blk light" id="conta">
+<div class="wrap">
+<p class="kick">A conta, sem promessa</p>
+<h2>Antes da parcela, <em>a conta inteira.</em></h2>
+<p class="sub">Veja o tamanho do valor nominal que passa pela sua mão em 5 anos (60 meses):</p>
+<div class="calc">
+<label class="calc-lbl" for="mes">
+<span>Quanto você separa por mês</span>
+<output id="mes-out">R$ 1.500</output>
+</label>
+<input id="mes" type="range" min="300" max="10000" step="100" value="1500" />
+<div class="calc-res">
+<small id="calc-formula">R$ 1.500/mês × 60 meses (5 anos)</small>
+<strong id="calc-total">R$ 90.000</strong>
+</div>
+<p class="calc-nota">
+<strong>Soma nominal ilustrativa</strong> — não é crédito, não é contemplação, não é rendimento, não é valor garantido.
+</p>
+</div>
+<ul class="conta-lines">
+<li><strong>Custo total real:</strong> taxa de administração, fundo de reserva e regra de reajuste mostrados antes de assinar.</li>
+<li><strong>Sorteio e lance:</strong> como a contemplação funciona no grupo — sem promessa de data ou de prazo.</li>
+<li><strong>Saída e imprevistos:</strong> regras de cancelamento e inadimplência na mesa, sem letra miúda.</li>
+</ul>
+</div>
+</section>
+<!-- QUEBRA 5: DIAGNÓSTICO EM 3 PASSOS + NÃO SERVE PARA VOCÊ SE... -->
+<section class="blk light" id="diagnostico">
+<div class="wrap">
+<p class="kick">Diagnóstico gratuito · 15 min</p>
+<h2>Em 15 minutos, <em>você sai sabendo.</em></h2>
+<div class="passos">
+<div class="passo">
+<b>01</b>
+<div>
+<h3>Sua cena real</h3>
+<p>Renda, momento e objetivo — a conversa começa sobre você, não sobre produto.</p>
+</div>
+</div>
+<div class="passo">
+<b>02</b>
+<div>
+<h3>A conta completa na mesa</h3>
+<p>Se consórcio serve ou não serve para o seu caso, com custos, regras e limites claros.</p>
+</div>
+</div>
+<div class="passo">
+<b>03</b>
+<div>
+<h3>Um próximo passo honesto</h3>
+<p>Você sai com clareza — inclusive se a resposta for “não faça agora”. Sem pressão.</p>
+</div>
+</div>
+</div>
+<div class="nao-box">
+<h3>Não serve para você se...</h3>
+<ul class="nao-list">
+<li>Precisa do bem amanhã ou depende de data certa de contemplação.</li>
+<li>Busca lucro rápido, rendimento ou substituto para previdência.</li>
+<li>A parcela apertaria o básico da sua casa.</li>
+<li>Prefere fechar no impulso sem ver taxas, reajustes e regras de cancelamento.</li>
+</ul>
+<p class="nao-foot">Se for o seu caso, eu digo na hora — e não vendo.</p>
+</div>
+</div>
+</section>
+<!-- QUEBRA 6: DECISÃO + FRASE FINAL DO ANDERSON -->
+<section class="blk dark decisao" id="decisao">
+<div class="wrap">
+<p class="kick">Decisão</p>
+<h2>Mais 5 anos <span class="tijolo">iguais?</span><br>Ou patrimônio <em>com seu nome?</em></h2>
+<p class="sub">O tempo vai passar de qualquer jeito. A diferença é se ele deixa patrimônio ou apenas boletos pagos.</p>
+<a
+class="cta js-wa"
+id="cta-final"
+href="https://wa.me/message/PF4MBFS2LIKIC1?text=PLANO%20%E2%80%94%20quero%20o%20diagn%C3%B3stico%20gratuito%20de%2015%20min."
+target="_blank"
+rel="noopener noreferrer"
+>Quero meu diagnóstico — PLANO</a>
+<p class="micro">15 min gratuitos · conta completa · sem promessa</p>
+<div class="assinatura">
+<blockquote>
+“Eu sou Anderson. Ajudo famílias a conquistar os seus sonhos com planejamento e sabedoria, sem se endividar no banco.”
+</blockquote>
+<p>Anderson Costa · @andcostabr</p>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<p><strong>Anderson Costa</strong> · @andcostabr · Planejamento patrimonial</p>
+<p class="legal">Consórcio não é investimento nem previdência. Sem promessa de contemplação, prazo, lucro ou economia. Diagnóstico gratuito de 15 minutos, sem obrigação de contratação.</p>
+</footer>
+<div class="sticky" id="sticky" aria-hidden="true">
+<a
+class="cta js-wa"
+id="cta-sticky"
+href="https://wa.me/message/PF4MBFS2LIKIC1?text=PLANO%20%E2%80%94%20quero%20o%20diagn%C3%B3stico%20gratuito%20de%2015%20min."
+target="_blank"
+rel="noopener noreferrer"
+>Quero meu diagnóstico — PLANO</a>
+</div>
+<script>
+(function () {
+var C = window.LANDING_CONFIG;
+var BASE = {
+t: 'Anos de trabalho.<br><span class="tijolo">Nada</span> com <em>seu nome.</em>',
+s: 'Planejamento patrimonial com <strong>consórcio</strong> — conta completa, sem promessa.',
+lim: '',
+l: [
+['Anos de trabalho', 'renda passou pela sua mão'],
+['Boletos, padrão e urgências', 'levaram quase tudo'],
+['Patrimônio no seu nome', 'quase nada']
+],
+p: 'O problema não é ganhar. É <em>não sobrar destino.</em>',
+a: ['Dinheiro sem destino definido', 'Sonho adiado “para quando sobrar”', 'Nunca sobra'],
+b: ['Valor separado com destino e nome', 'Conta completa antes de assinar', 'Patrimônio em construção, mês a mês'],
+o: ''
+};
+var AV = {
+empreendedor: {
+t: 'Agenda cheia.<br>Patrimônio <span class="tijolo">vazio.</span>',
+s: 'A empresa gira e no seu nome fica quase nada. Planejamento patrimonial com <strong>consórcio</strong> — conta completa, sem promessa.',
+lim: '',
+l: [
+['Faturamento', 'gira todo mês'],
+['Caixa da empresa', 'paga tudo'],
+['Patrimônio no seu nome', 'quase nada']
+],
+p: 'A empresa cresce. <em>Você, não.</em>',
+a: ['Caixa misturado com a vida pessoal', 'Patrimônio só dentro da empresa', 'Se a empresa parar, você para'],
+b: ['Valor seu, separado do caixa', 'Patrimônio pessoal em construção', 'A empresa trabalha e você acumula'],
+o: 'sou empreendedor e quero patrimônio no meu nome'
+},
+liberal: {
+t: 'Se você para,<br>a renda <span class="tijolo">para.</span>',
+s: 'Agenda lotada não é patrimônio. Planejamento patrimonial com <strong>consórcio</strong> — conta completa, sem promessa.',
+lim: '',
+l: [
+['Agenda', 'lotada'],
+['Férias e imprevistos', 'sem renda'],
+['Patrimônio construído', 'quase nada']
+],
+p: 'Você é o produto. <em>E o produto cansa.</em>',
+a: ['Renda depende de você atendendo', 'Parou, zerou', 'Futuro adiado para “depois”'],
+b: ['Parte da renda com destino definido', 'Patrimônio em construção mês a mês', 'Você constrói além da agenda'],
+o: 'sou profissional liberal e quero construir patrimônio'
+},
+assalariado: {
+t: 'Salário bom.<br>Dia 10, <span class="tijolo">nada</span> sobrou.',
+s: 'Não é falta de salário. É falta de destino antes dos boletos. Planejamento patrimonial com <strong>consórcio</strong> — conta completa, sem promessa.',
+lim: '',
+l: [
+['Salário', 'entra todo mês'],
+['Boletos e padrão', 'decidem por você'],
+['O que sobra', 'quase nada']
+],
+p: 'Quem decide primeiro: <em>o dia 10 ou o seu plano?</em>',
+a: ['Salário preso aos boletos', 'Sonho sempre para o mês que vem', 'Anos passam e pouco fica'],
+b: ['Destino definido antes de gastar', 'Patrimônio em construção mensal', 'O salário passa a deixar rastro'],
+o: 'tenho salário bom e quero construir patrimônio'
+},
+aposentadoria: {
+t: 'E se o INSS for<br>sua <span class="tijolo">única</span> perna?',
+s: 'Depender de uma perna só é risco. Planejamento patrimonial com <strong>consórcio</strong> — conta completa, sem promessa.',
+lim: 'Limite claro: consórcio não é previdência nem investimento.',
+l: [
+['Anos contribuindo', 'décadas'],
+['Benefício futuro', 'incerto'],
+['Segunda perna patrimonial', 'não existe ainda']
+],
+p: 'Aposentadoria não se <em>improvisa aos 60.</em>',
+a: ['Só o INSS como plano', 'Benefício que você não controla', 'Sem patrimônio próprio construído'],
+b: ['Patrimônio próprio em construção', 'Conta completa e limites claros', 'Mais margem de escolha no futuro'],
+o: 'quero construir patrimônio próprio além do INSS'
+},
+indicacao: {
+t: 'Você confia em quem indicou.<br>Já viu a conta <span class="tijolo">inteira?</span>',
+s: 'Indicação abre a porta. A decisão pede a conta completa: planejamento patrimonial com <strong>consórcio</strong>, sem promessa.',
+lim: '',
+l: [
+['A indicação', 'chegou'],
+['A parcela', 'parece bonita'],
+['A conta completa', 'ninguém mostrou']
+],
+p: 'Confiança sem conta <em>não é plano.</em>',
+a: ['Parcela bonita sem custo total', 'Expectativa de prazo sem base', 'Risco de assinar no escuro'],
+b: ['Taxa, reserva e reajuste na mesa', 'Limites honestos ditos antes', 'Decisão com os olhos abertos'],
+o: 'vim por indicação e quero ver a conta completa'
+}
+};
+var active = null;
+var elT = document.getElementById('h-title');
+var elS = document.getElementById('h-sub');
+var elLim = document.getElementById('h-limit');
+var elL = document.getElementById('ledger');
+var elP = document.getElementById('punch');
+var elA = document.getElementById('l-hoje');
+var elB = document.getElementById('l-plano');
+var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+var was = Array.prototype.slice.call(document.querySelectorAll('.js-wa'));
+function render(k, push) {
+var d = k && AV[k] ? AV[k] : BASE;
+active = k && AV[k] ? k : null;
+elT.innerHTML = d.t;
+elS.innerHTML = d.s;
+elLim.textContent = d.lim;
+elLim.classList.toggle('on', Boolean(d.lim));
+elL.innerHTML = '';
+d.l.forEach(function (r) {
+var row = document.createElement('div');
+row.className = 'ledger-row';
+var sp = document.createElement('span'); sp.textContent = r[0];
+var st = document.createElement('strong'); st.textContent = r[1];
+row.appendChild(sp); row.appendChild(st); elL.appendChild(row);
+});
+elP.innerHTML = d.p;
+elA.innerHTML = '';
+d.a.forEach(function (x) { var li = document.createElement('li'); li.textContent = x; elA.appendChild(li); });
+elB.innerHTML = '';
+d.b.forEach(function (x) { var li = document.createElement('li'); li.textContent = x; elB.appendChild(li); });
+chips.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-a') === active ? 'true' : 'false'); });
+var msg = d.o ? C.mensagemPadrao + ' Meu objetivo: ' + d.o + '.' : C.mensagemPadrao;
+var href = C.waBaseUrl + '?text=' + encodeURIComponent(msg);
+was.forEach(function (a) { a.textContent = C.ctaTexto; a.setAttribute('href', href); });
+if (push) {
+try { history.replaceState(null, '', active ? '?avatar=' + active : location.pathname); } catch (e) {}
+}
+}
+chips.forEach(function (b) {
+b.addEventListener('click', function () {
+var k = b.getAttribute('data-a');
+render(active === k ? null : k, true);
+});
+});
+var q = new URLSearchParams(location.search).get('avatar');
+render(q && AV[q] ? q : null, false);
+var mes = document.getElementById('mes');
+var mesOut = document.getElementById('mes-out');
+var formula = document.getElementById('calc-formula');
+var total = document.getElementById('calc-total');
+var brl = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
+function calc() {
+var m = Number(mes.value);
+var f = brl.format(m);
+mesOut.textContent = f;
+formula.textContent = f + '/mês × 60 meses (5 anos)';
+total.textContent = brl.format(m * 60);
+}
+mes.addEventListener('input', calc);
+calc();
+var hero = document.getElementById('hero');
+var decisao = document.getElementById('decisao');
+var sticky = document.getElementById('sticky');
+function onScroll() {
+var afterHero = hero.getBoundingClientRect().bottom < 20;
+var atDecisao = decisao.getBoundingClientRect().top < window.innerHeight - 60;
+var show = afterHero && !atDecisao;
+sticky.classList.toggle('on', show);
+sticky.setAttribute('aria-hidden', String(!show));
+}
+window.addEventListener('scroll', onScroll, { passive: true });
+window.addEventListener('resize', onScroll, { passive: true });
+onScroll();
+})();
+</script>
+</body>
+</html>
